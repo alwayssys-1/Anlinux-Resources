@@ -23,3 +23,5 @@ To bootstrap a system, simply run:
 For example: 
 
 > ./bootstrap.sh armhf /home/user/ubuntu/armhf
+
+wget https://raw.githubusercontent.com/EXALAB/AnLinux-Resources/master/Scripts/installer/Debian/install.sh && bash install.sh
